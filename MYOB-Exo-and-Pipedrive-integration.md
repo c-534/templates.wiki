@@ -21,6 +21,9 @@ From **MYOB Exo** you will need:
 
 Prepare all of these information, you will need this later.
 
+If you need help on how to setup **MYOB Exo** for API access please refer to the MYOB documentation:
+<a href="http://help.myob.com.au/exo/onthego/releasenotes/131/MYOB%20EXO%20Business%20Services%20Release%20Notes.pdf" target="_blank">MYOB EXO Business Services</a>.
+
 Now you have everything what's needed from **MYOB Exo**.
 
 ## c-534.io setup
