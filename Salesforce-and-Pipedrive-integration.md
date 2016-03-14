@@ -7,16 +7,16 @@ This integration will add one Account in **Salesforce** when a new Organization 
 In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is, please go ahead and read about it on our <a href="https://github.com/c-534/documentation/wiki/Quick-Start#microservice" target="_blank">wiki page</a>!
 
 What you'll need to proceed:
-* **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/register" target="_blank">register</a> for a free trial)
-* **<a href="http://www.salesforce.com" target="_blank">Salesforce</a>** account (you can <a href="https://www.salesforce.com/form/signup/freetrial-sales.jsp" target="_blank">register</a> for a free trial)
-* **<a href="http://pipedrive.com" target="_blank">Pipedrive</a>** account (you can <a href="https://app.pipedrive.com/register" target="_blank">register</a> for a free trial)
+* **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/register" target="_blank">sign up</a> for a free trial)
+* **<a href="http://www.salesforce.com" target="_blank">Salesforce</a>** account (you can <a href="https://www.salesforce.com/form/signup/freetrial-sales.jsp" target="_blank">sign up</a> for a free trial)
+* **<a href="http://pipedrive.com" target="_blank">Pipedrive</a>** account (you can <a href="https://app.pipedrive.com/register" target="_blank">sign up</a> for a free trial)
 
 **Let's start!**  
 
 ## Salesforce setup
 To get started with this integration you will need to create a new OAuth application in **Salesforce**. Here's how to do that:
 
-1. Login to your **Salesforce** account.
+1. Log in to your **Salesforce** account.
 1. Go to your accounts' "Setup Home".
 1. In "Quick find" box enter: "Apps".
 1. Select "Apps".
@@ -42,7 +42,7 @@ To get started with this integration you will need to create one **Microservice*
 
 Here's how to do that:
 
-1. Login to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account.
+1. Log in to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account.
 1. Go to "Company profile".  
 ![](https://raw.githubusercontent.com/c-534/templates/master/_img/c534_company_profile_edited.png)
 1. Go to "Connections" tab.
