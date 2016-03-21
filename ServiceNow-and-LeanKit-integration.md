@@ -7,7 +7,7 @@ This integration will create one **LeanKit** card when a new Incident will be cr
 In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is please go ahead and read about it on our <a href="https://github.com/c-534/documentation/wiki/Quick-Start#microservice" target="_blank">wiki page</a>!
 
 What you'll need to proceed:
-* **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/register" target="_blank">sign up</a> for a free trial)
+* **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/signup" target="_blank">sign up</a> for a free trial)
 * **<a href="http://http://www.servicenow.com/" target="_blank">ServiceNow</a>** account (or you can use publicly available <a href="https://demo007.service-now.com/login.do" target="_blank">demo account</a>, User name: admin, Password: admin)
 * **<a href="http://leankit.com" target="_blank">LeanKit</a>** account (you can <a href="http://info.leankit.com/get-leankit" target="_blank">sign up</a> for a free trial)
 
