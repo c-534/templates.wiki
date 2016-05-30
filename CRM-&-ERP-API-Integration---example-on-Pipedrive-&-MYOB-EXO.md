@@ -1,6 +1,7 @@
-# How to create an integration between MYOB Exo and Pipedrive? #
+# How to create an API integration between your CRM & ERP applications?#
+Need to set an API integration between CRM & ERP - than take a look at this example we've prepared based on MYOB Exo and Pipedrive  .
 
-In this example I'll show you how to create a simple integration between **MYOB Exo** and **Pipedrive** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
+In this example we'll show you how to create a simple integration between **MYOB Exo** and **Pipedrive** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
 This integration will add one Contact in **MYOB Exo** when a new Person will be created in **Pipedrive**.
 
