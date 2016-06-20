@@ -1,6 +1,6 @@
 # How to create an integration between SMS API and Pipedrive? #
 
-In this example I'll show you how to create a simple integration between **Pipedrive** and **SMSAPI** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
+In this example I'll show you how to create a simple integration between **SMSAPI** and **Pipedrive** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
 This integration will send one SMS through **SMSAPI** when Deal will change it's status in **Pipedrive**.
 
