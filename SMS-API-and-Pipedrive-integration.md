@@ -1,4 +1,4 @@
-# How to create an integration between SMSAPI and Pipedrive? #
+# How to create an integration between SMS API and Pipedrive? #
 
 In this example I'll show you how to create a simple integration between **Pipedrive** and **SMSAPI** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
