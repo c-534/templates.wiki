@@ -2,7 +2,7 @@
 
 In this example I'll show you how to create a simple integration between **SMSAPI** and **Pipedrive** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
-This integration will send one SMS through **SMSAPI** when Deal will change it's status in **Pipedrive**.
+This integration will send one SMS through **SMSAPI** when Deal will change it's status in **Pipedrive**. This is just an example of one integration that you can create with our platform. Use c-534.io to integrate SMSAPI with other applications!
 
 To create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create three **Microservices** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is, please go ahead and read about it on our <a href="https://github.com/c-534/documentation/wiki/Quick-Start#Microservice" target="_blank">wiki page</a>!
 
