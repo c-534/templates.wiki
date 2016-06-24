@@ -6,7 +6,7 @@ This integration will send one SMS through **SMSAPI** when Deal will change it's
 
 To create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create three **Microservices** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is, please go ahead and read about it on our <a href="https://github.com/c-534/documentation/wiki/Quick-Start#Microservice" target="_blank">wiki page</a>!
 
-##  What you'll need to proceed:
+##  **What you'll need to proceed**:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can create it for free <a href="https://app.c-534.io/profile/signup" target="_blank">here</a>.)
 * **<a href="http://https://www.smsapi.pl/" target="_blank">SMSAPI</a>** account (click <a href="https://www.smsapi.pl/rejestracja#/" target="_blank">here</a> for a free trial.)
 * **<a href="http://Pipedrive.com" target="_blank">Pipedrive</a>** account (click <a href="https://app.Pipedrive.com/register" target="_blank">sign up</a> for a free trial.)
