@@ -1,4 +1,4 @@
-# How to create an integration between Fakturowania and Pipedrive? #
+# How to create an integration between Fakturownia and Pipedrive? #
 
 This example shows you how to create a simple integration between **Fakturowania** and **Pipedrive** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
