@@ -22,7 +22,7 @@ If you looking for information about how to obtain **API token**, see <a href= "
 ```
 https://YOUR_DOMAIN.fakturownia.pl/clients.json
 ``` 
-Remember to replace "YOUR_DOMAIN", by name choosen when signed up **Fakturowania**! After you prepare all of these information, you can move to next step. 
+Remember to replace "YOUR_DOMAIN", by name choosen when signed up **Fakturowania**. After you prepare all of these information, you can move to next step. 
 
 ## **c-534.io setup**
 To get started with this integration you will need an Microservice. To  create Microservice in c-534.io, follow these steps:
