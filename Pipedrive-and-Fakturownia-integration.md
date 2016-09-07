@@ -8,7 +8,7 @@ To perform this integration you must create one **Microservice** on **<a href="h
 
 ##  **What you'll need to proceed**:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can create it for free <a href="https://app.c-534.io/profile/signup" target="_blank">here</a>.)
-* **<a href="http://https://www.smsapi.pl/" target="_blank">SMSAPI</a>** account (click <a href="https://www.smsapi.pl/rejestracja#/" target="_blank">here</a> for a free trial.)
+* **<a href="http://https://www.smsapi.pl/" target="_blank">Fakrutownia</a>** account (click <a href="https://app.fakturownia.pl/signup" target="_blank">here</a> for a free trial.)
 * **<a href="http://Pipedrive.com" target="_blank">Pipedrive</a>** account (click <a href="https://app.Pipedrive.com/register" target="_blank">sign up</a> for a free trial.)
 
 **Let's begin!**
