@@ -22,12 +22,12 @@ If you looking for information about how to obtain **API token**, see <a href= "
 ```
 https://YOUR_DOMAIN.fakturownia.pl/clients.json
 ``` 
-Remember to replace "YOUR_DOMAIN", by name choosen when signed up **Fakturowania**. After you prepare all of these information, you can move to next step. 
+Remember to replace "YOUR_DOMAIN", by name chosen when signed up **Fakturowania**. After you prepare all of this information, you can move to next step. 
 
 ## **c-534.io setup**
-To get started with this integration you will need an Microservice. To  create Microservice in c-534.io, follow these steps:
+To get started with this integration you will need a Microservice. To  create Microservice in c-534.io, follow these steps:
 
-1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/fakturownia/pipedrive/create_fakturownia_contact_from_pipedrive_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Contact in **Fakturownia** when nwe Person would be crated in **Pipedrive**. Fill below all the data you obtaind during **Fakturownia** setup ( as outlined by the green box):
+1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/fakturownia/pipedrive/create_fakturownia_contact_from_pipedrive_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Contact in **Fakturownia** when new Person would be crated in **Pipedrive**. Fill below all the data you obtaind during **Fakturownia** setup ( as outlined by the green box):
 
 ![](https://raw.githubusercontent.com/c-534/templates/master/_img/c534_pipedrive_fakturowania_create_microservice.png) 
 1. Click "Save".
