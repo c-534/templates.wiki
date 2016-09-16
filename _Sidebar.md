@@ -2,3 +2,4 @@
 * [Salesforce and Pipedrive integration](https://github.com/c-534/templates/wiki/Salesforce-and-Pipedrive-integration)
 * [ServiceNow and LeanKit integration](https://github.com/c-534/templates/wiki/ServiceNow-and-LeanKit-integration)
 * [SMSAPI and Pipedrive integration](https://github.com/c-534/templates/wiki/SMSAPI-and-Pipedrive-integration)
+* [Pipedrive and Fakturownia integration](https://github.com/c-534/templates/wiki/Pipedrive-and-Fakturownia-integration)
