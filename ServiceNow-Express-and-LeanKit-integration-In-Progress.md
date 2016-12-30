@@ -1,4 +1,4 @@
-# How to create an integration between ServiceNow and LeanKit? #
+# How to create an integration between ServiceNow Express and LeanKit? #
 
 In this example I'll show you how to create a simple integration between ServiceNow and LeanKit using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
