@@ -39,10 +39,10 @@ To get started with this integration you will need to create one **Microservice*
 Here are the neccessary steps to do that:
 
 1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new cards in **LeanKit** when new Incidents would be created in **ServiceNow**. The keys "board_id" and "lane_id" you obtained during the **LeanKit** setup. Fill in those plus your **LeanKit** user name and password like in the green box below:
-![](https://github.com/c-534/templates/blob/master/_img/c534_new_microservice_edited.png).
+-----------------tu okno dodawania nowego mikroserwisu------------------------------------
 1. Click "Save".
 1. Now go to "Transformation" tab and fill in your desired Card Type Id from **LeanKit** you obtained during "LeanKit setup". This is the card type which will be created in **LeanKit** by the integration.
-![](https://github.com/c-534/templates/blob/master/_img/c534_microservice_transformation_edited.png)
+--------------- tu okno tworzenia nowej transformacji-----------------------------------
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
 ```
 https://app.c534.io/microservice/config/YOU_WILL_NEED_THIS_PART
@@ -58,7 +58,7 @@ The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
-<ol start=7>
+<ol start=1>
 <li>Now you can click "Submit" to save newly created REST message.</li>
 </ol> 
 
