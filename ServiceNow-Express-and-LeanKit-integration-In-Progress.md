@@ -8,7 +8,7 @@ In order to create this integration on your **<a href="http://app.c-534.io" targ
 
 What you'll need to proceed:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/signup" target="_blank">sign up</a> for a free trial)
-* **<a href="http://www.servicenow.com/" target="_blank">ServiceNow</a>** account. (ServiceNow does not provide public sandboxes for unregistered users anymore. )
+* **<a href="http://www.servicenow.com/products/express/smb-service-management-software.html" target="_blank">ServiceNow</a>** account. (ServiceNow does not provide public sandboxes for unregistered users anymore. sprawdzić, można demo free trial  )
 * **<a href="http://leankit.com" target="_blank">LeanKit</a>** account (you can <a href="http://info.leankit.com/get-leankit" target="_blank">sign up</a> for a free trial)
 
 **Let's start!**  
@@ -39,10 +39,10 @@ To get started with this integration you will need to create one **Microservice*
 Here are the neccessary steps to do that:
 
 1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new cards in **LeanKit** when new Incidents would be created in **ServiceNow**. The keys "board_id" and "lane_id" you obtained during the **LeanKit** setup. Fill in those plus your **LeanKit** user name and password like in the green box below:
------------------tu okno dodawania nowego mikroserwisu------------------------------------
+![](https://github.com/c-534/templates/blob/master/_img/c534_sne_leankit_new_microservice.png).
 1. Click "Save".
 1. Now go to "Transformation" tab and fill in your desired Card Type Id from **LeanKit** you obtained during "LeanKit setup". This is the card type which will be created in **LeanKit** by the integration.
---------------- tu okno tworzenia nowej transformacji-----------------------------------
+![](https://github.com/c-534/templates/blob/master/_img/c534_transfromation.png).
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
 ```
 https://app.c534.io/microservice/config/YOU_WILL_NEED_THIS_PART
