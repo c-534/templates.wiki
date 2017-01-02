@@ -64,14 +64,25 @@ Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
 ```
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
-Copy this link. Now you create new REST message
-2. 
+Copy this link. 
+2. Now add a new "REST message" definition
+--link do nowej rest message--
 
  Second you will need to create new Business Rule definition
 
 --screen ze zdjęciem do tworzenia mikroservisu--
 Fill in the endpoint with c-534.io along with Microservice urlsafe you copied earlier in this tutorial.
-Now you can click "Submit" to save newly created REST message.
+
+--screen z nowo tworzona rest message----
+
+3.Now you can click "Submit" to save newly created REST message.
+4. Click on you newly created REST message to configure it.
+Then on HTTP Methods section click on post
+--screen z edycji rest message--
+and fill inputs like below:
+
+--screen z edycji post--
+5.Now you can click "Update" to save newly created REST message.
 
 
 Now you have everything configured in **ServiceNow Express**!
