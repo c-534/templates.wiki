@@ -51,18 +51,29 @@ Copy your urlsafe for later use. It will be needed during **ServiceNow Express**
 
 Now you are all set in c-534.io!
 
-## ServiceNow setup
-In **ServiceNow** you will need to create one Business Rule and one REST message definition. So let's get started!
-
+## ServiceNow Express setup
+In **ServiceNow Express** you will need to create one Business Rule and one REST message definition. So let's get started!
+<ol start=1>
+<li>First you will need to create new REST message definition</li>
+We need some prepare, you will need endpoint to create new rest message:
 The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
-<ol start=1>
+Beacuse of ServiceNow Express limitation, you will nedd to create short wersion of The endpoint link. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste url like below:
+Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
+```
+https://goo.gl/SHORT_VERSION_OF_LINK
+```
+Copy this link. No
+<li>Second you will need to create new Business Rule definition</li>
+
+--screen ze zdjęciem do tworzenia mikroservisu--
+<li>Fill in the endpoint with c-534.io along with Microservice urlsafe you copied earlier in this tutorial.</li>
 <li>Now you can click "Submit" to save newly created REST message.</li>
 </ol> 
 
-Now you have everything configured in **ServiceNow**!
+Now you have everything configured in **ServiceNow Express**!
 
 ## Now you have completed all the required steps!
-Now you can create a new Incident in **ServiceNow**, in a matter of couple of seconds you should see a new card created in **LeanKit**. If something went wrong don't hesitate and <a href="http://www.c-534.io/contact-us/" target="_blank">contact us</a>. We will be glad to give you a hand!
+Now you can create a new Incident in **ServiceNow Express**, in a matter of couple of seconds you should see a new card created in **LeanKit**. If something went wrong don't hesitate and <a href="http://www.c-534.io/contact-us/" target="_blank">contact us</a>. We will be glad to give you a hand!
