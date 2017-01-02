@@ -85,7 +85,16 @@ and fill inputs like below:
 
 5.Now you can click "Update" to save newly created REST message.
 
+6. Add a new Business Rule in ServiceNow Express. It's like defining an action in response to new Incident created in ServiceNow Express.
+![](https://github.com/c-534/templates/blob/master/_img/new_business_rule.png).
 
+7. Setup new Business Rule (fill in according to green boxes below): 
+![](https://github.com/c-534/templates/blob/master/_img/edit_business_rule1.png).
+![](https://github.com/c-534/templates/blob/master/_img/edit_business_rule2.png). 
+
+
+8.Click "Submit" to save newly created Business Rule.
+ 
 Now you have everything configured in **ServiceNow Express**!
 
 ## Now you have completed all the required steps!
