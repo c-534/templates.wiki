@@ -60,28 +60,29 @@ The "Endpoint" you need to paste should be:
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
 Beacuse of ServiceNow Express limitation, you will nedd to create short wersion of The endpoint link. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste url like below:
+![](https://github.com/c-534/templates/blob/master/_img/google_url_shortener.png).
 Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
 ```
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
 Copy this link. 
 2. Now add a new "REST message" definition
---link do nowej rest message--
+![](https://github.com/c-534/templates/blob/master/_img/snexpress_new_rest_message.png).
 
- Second you will need to create new Business Rule definition
+Fill in the endpoint with c-534.io shorter urlsafe copied earlier in this tutorial.
 
---screen ze zdjęciem do tworzenia mikroservisu--
-Fill in the endpoint with c-534.io along with Microservice urlsafe you copied earlier in this tutorial.
-
---screen z nowo tworzona rest message----
+![](https://github.com/c-534/templates/blob/master/_img/sn_new_rest_message.png).
 
 3.Now you can click "Submit" to save newly created REST message.
 4. Click on you newly created REST message to configure it.
 Then on HTTP Methods section click on post
---screen z edycji rest message--
+
+![](https://github.com/c-534/templates/blob/master/_img/sn_rest_message_edit.png).
+
 and fill inputs like below:
 
---screen z edycji post--
+![](https://github.com/c-534/templates/blob/master/_img/sn_post_edit.png).
+
 5.Now you can click "Update" to save newly created REST message.
 
 
