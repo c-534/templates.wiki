@@ -54,7 +54,9 @@ Now you are all set in c-534.io!
 ## ServiceNow Express setup
 In **ServiceNow Express** you will need to create one Business Rule and one REST message definition.
 First you will need to create new REST message definition
-1. We need some prepare, you will need endpoint to create new rest message:
+
+<ol start=1>
+<li>We need some prepare, you will need endpoint to create new rest message:
 The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
@@ -65,7 +67,7 @@ Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
 ```
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
-Copy this link. 
+Copy this link.</li> 
 1. Now add a new "REST message" definition
 ![](https://github.com/c-534/templates/blob/master/_img/snexpress_new_rest_message.png).
 
@@ -94,7 +96,7 @@ and fill inputs like below:
 
 
 1. Click "Submit" to save newly created Business Rule.
- 
+</ol> 
 Now you have everything configured in **ServiceNow Express**!
 
 ## Now you have completed all the required steps!
