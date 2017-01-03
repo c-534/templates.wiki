@@ -53,38 +53,37 @@ Now you are all set in c-534.io!
 
 ## ServiceNow Express setup
 In **ServiceNow Express** you will need to create one Business Rule and one REST message definition.
-First you will need to create new REST message definition
+Let's start from the creation "REST message".
 
-1. We need some prepare, you will need endpoint to create new rest message:
+1. You will need endpoint url to create new rest message:
 The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
-Beacuse of ServiceNow Express limitation, you will nedd to create short wersion of The endpoint link. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste url like below:
+Because of ServiceNow Express limitation, you will need to create short version of The endpoint link. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste url as below:
 ![](https://github.com/c-534/templates/blob/master/_img/google_url_shortener.png).
 
-
-Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
+Then click "SHORTEN URL".You will receive shorter version of The endpoint link:
 ```
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
-Copy this link.
+Copy the entire link.
 <ol start=2>
 <li>Now add a new "REST message" definition</li>
 </ol>
 ![](https://github.com/c-534/templates/blob/master/_img/snexpress_new_rest_message.png).
 
-Fill in the endpoint with c-534.io shorter urlsafe copied earlier in this tutorial.
+Fill in the endpoint with c-534.io shorter link copied earlier in this tutorial.
 ![](https://github.com/c-534/templates/blob/master/_img/sn_new_rest_message.png).
 <ol start=3>
 <li>Now you can click "Submit" to save newly created REST message.</li>
 </ol>
 <ol start=4>
-<li>Click on you newly created REST message to configure it. Then on HTTP Methods section click on post</li>
+<li>Click on you newly created "REST message" to configure it. Then on "HTTP Methods" section click on "post"</li>
 </ol>
 ![](https://github.com/c-534/templates/blob/master/_img/sn_rest_message_edit.png).
 
-and fill inputs like below:
+and fill inputs as below:
 
 ![](https://github.com/c-534/templates/blob/master/_img/sn_post_edit.png).
 <ol start=5>
