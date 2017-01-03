@@ -2,13 +2,13 @@
 
 In this example I'll show you how to create a simple integration between ServiceNow Express and LeanKit using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
-This integration will create one **LeanKit** card when a new Incident will be created in **ServiceNow**.
+This integration will create one **LeanKit** card when a new Incident will be created in **ServiceNow Express**.
 
 In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is please go ahead and read about it on our <a href="https://github.com/c-534/documentation/wiki/Quick-Start#microservice" target="_blank">wiki page</a>!
 
 What you'll need to proceed:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/signup" target="_blank">sign up</a> for a free trial)
-* **<a href="http://www.servicenow.com/products/express/smb-service-management-software.html" target="_blank">ServiceNow Express</a>** account. (you can <a href="http://www.servicenow.com/products/express/smb-service-management-software.html" target="_blank">sign up</a> for a free trial)
+* **<a href="http://www.servicenow.com/products/express/smb-service-management-software.html" target="_blank">ServiceNow Express</a>** account (you can <a href="http://www.servicenow.com/products/express/smb-service-management-software.html" target="_blank">sign up</a> for a free trial)
 * **<a href="http://leankit.com" target="_blank">LeanKit</a>** account (you can <a href="http://info.leankit.com/get-leankit" target="_blank">sign up</a> for a free trial)
 
 **Let's start!**  
@@ -52,9 +52,9 @@ Copy your urlsafe for later use. It will be needed during **ServiceNow Express**
 Now you are all set in c-534.io!
 
 ## ServiceNow Express setup
-In **ServiceNow Express** you will need to create one Business Rule and one REST message definition. So let's get started!
+In **ServiceNow Express** you will need to create one Business Rule and one REST message definition.
 First you will need to create new REST message definition
-1.We need some prepare, you will need endpoint to create new rest message:
+1. We need some prepare, you will need endpoint to create new rest message:
 The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
@@ -66,15 +66,15 @@ Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
 Copy this link. 
-2. Now add a new "REST message" definition
+1. Now add a new "REST message" definition
 ![](https://github.com/c-534/templates/blob/master/_img/snexpress_new_rest_message.png).
 
 Fill in the endpoint with c-534.io shorter urlsafe copied earlier in this tutorial.
 
 ![](https://github.com/c-534/templates/blob/master/_img/sn_new_rest_message.png).
 
-3.Now you can click "Submit" to save newly created REST message.
-4. Click on you newly created REST message to configure it.
+1. Now you can click "Submit" to save newly created REST message.
+1. Click on you newly created REST message to configure it.
 Then on HTTP Methods section click on post
 
 ![](https://github.com/c-534/templates/blob/master/_img/sn_rest_message_edit.png).
@@ -83,17 +83,17 @@ and fill inputs like below:
 
 ![](https://github.com/c-534/templates/blob/master/_img/sn_post_edit.png).
 
-5.Now you can click "Update" to save newly created REST message.
+1. Now you can click "Update" to save newly created REST message.
 
-6. Add a new Business Rule in ServiceNow Express. It's like defining an action in response to new Incident created in ServiceNow Express.
+1. Add a new Business Rule in ServiceNow Express. It's like defining an action in response to new Incident created in ServiceNow Express.
 ![](https://github.com/c-534/templates/blob/master/_img/new_business_rule.png).
 
-7. Setup new Business Rule (fill in according to green boxes below): 
+1. Setup new Business Rule (fill in according to green boxes below): 
 ![](https://github.com/c-534/templates/blob/master/_img/edit_business_rule1.png).
 ![](https://github.com/c-534/templates/blob/master/_img/edit_business_rule2.png). 
 
 
-8.Click "Submit" to save newly created Business Rule.
+1. Click "Submit" to save newly created Business Rule.
  
 Now you have everything configured in **ServiceNow Express**!
 
