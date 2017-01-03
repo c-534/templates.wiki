@@ -56,7 +56,7 @@ In **ServiceNow Express** you will need to create one Business Rule and one REST
 First you will need to create new REST message definition
 
 <ol start=1>
-<li>We need some prepare, you will need endpoint to create new rest message:
+<li>We need some prepare, you will need endpoint to create new rest message:</li> 
 The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
@@ -67,7 +67,7 @@ Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
 ```
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
-Copy this link.</li> 
+Copy this link.
 1. Now add a new "REST message" definition
 ![](https://github.com/c-534/templates/blob/master/_img/snexpress_new_rest_message.png).
 
