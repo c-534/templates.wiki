@@ -81,7 +81,7 @@ Fill in the endpoint with c-534.io shorter link copied earlier in this tutorial.
 <ol start=4>
 <li>Click on you newly created "REST message" to configure it. Then on "HTTP Methods" section click on "post"</li>
 </ol>
-
+![](https://github.com/c-534/templates/blob/master/_img/sn_rest_message_edit.png).
 
 and fill inputs as below:
 
