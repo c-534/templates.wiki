@@ -69,34 +69,39 @@ Then click "SHORTEN URL".You will recieive shorten wersion of link, looked like:
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
 Copy this link.
-
-2. Now add a new "REST message" definition
+<ol start=2>
+<li>Now add a new "REST message" definition</li>
+</ol>
 ![](https://github.com/c-534/templates/blob/master/_img/snexpress_new_rest_message.png).
 
 Fill in the endpoint with c-534.io shorter urlsafe copied earlier in this tutorial.
 ![](https://github.com/c-534/templates/blob/master/_img/sn_new_rest_message.png).
-
-3. Now you can click "Submit" to save newly created REST message.
-
-4. Click on you newly created REST message to configure it. Then on HTTP Methods section click on post
-
+<ol start=3>
+<li>Now you can click "Submit" to save newly created REST message.</li>
+</ol>
+<ol start=4>
+<li>Click on you newly created REST message to configure it. Then on HTTP Methods section click on post</li>
+</ol>
 ![](https://github.com/c-534/templates/blob/master/_img/sn_rest_message_edit.png).
 
 and fill inputs like below:
 
 ![](https://github.com/c-534/templates/blob/master/_img/sn_post_edit.png).
-
-5. Now you can click "Update" to save newly created REST message.
-
-6. Add a new Business Rule in ServiceNow Express. It's like defining an action in response to new Incident created in ServiceNow Express.
+<ol start=5>
+<li>Now you can click "Update" to save newly created REST message.</li>
+</ol>
+<ol start=6>
+<li>Add a new Business Rule in ServiceNow Express. It's like defining an action in response to new Incident created in ServiceNow Express.</li>
+</ol>
 ![](https://github.com/c-534/templates/blob/master/_img/new_business_rule.png).
-
-7. Setup new Business Rule (fill in according to green boxes below): 
+<ol start=7>
+<li>Setup new Business Rule (fill in according to green boxes below):</li>
+</ol>
 ![](https://github.com/c-534/templates/blob/master/_img/edit_business_rule1.png).
 ![](https://github.com/c-534/templates/blob/master/_img/edit_business_rule2.png). 
-
-8. Click "Submit" to save newly created Business Rule.
-
+<ol start=8>
+<li>Click "Submit" to save newly created Business Rule.</li>
+</ol>
 Now you have everything configured in **ServiceNow Express**!
 
 ## Now you have completed all the required steps!
