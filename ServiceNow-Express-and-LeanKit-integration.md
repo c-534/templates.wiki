@@ -52,10 +52,10 @@ Copy your urlsafe for later use. It will be needed during **ServiceNow Express**
 Now you are all set in c-534.io!
 
 ## ServiceNow Express setup
-In **ServiceNow Express** you will need to create one Business Rule and one REST message definition.
+In **ServiceNow Express** you will need to create one Business Rule and one "REST message" definition.
 Let's start from the creation "REST message".
 
-1. You will need endpoint url to create new rest message:
+1. You will need endpoint url to create new "REST message":
 The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
@@ -76,7 +76,7 @@ Copy the entire link.
 Fill in the endpoint with c-534.io shorter link copied earlier in this tutorial.
 ![](https://github.com/c-534/templates/blob/master/_img/sn_new_rest_message.png).
 <ol start=3>
-<li>Now you can click "Submit" to save newly created REST message.</li>
+<li>Now you can click "Submit" to save newly created "REST message".</li>
 </ol>
 <ol start=4>
 <li>Click on you newly created "REST message" to configure it. Then on "HTTP Methods" section click on "post"</li>
@@ -87,7 +87,7 @@ and fill inputs as below:
 
 ![](https://github.com/c-534/templates/blob/master/_img/sn_post_edit.png).
 <ol start=5>
-<li>Now you can click "Update" to save newly created REST message.</li>
+<li>Now you can click "Update" to save newly created "REST message".</li>
 </ol>
 <ol start=6>
 <li>Add a new Business Rule in ServiceNow Express. It's like defining an action in response to new Incident created in ServiceNow Express.</li>
