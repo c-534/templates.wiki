@@ -60,12 +60,12 @@ The endpoint you need to use should be:
 ```
 https://prod-k534-lit534.appspot.com/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
-Because of ServiceNow Express limitation of endpoint maximum size, you will need to create short version of The endpoint url. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste long version of endpoint url as below:
-![](https://github.com/c-534/templates/blob/master/_img/google_url_shortener.png).
+Because of ServiceNow Express limitation of endpoint maximum size, you will need to create short version of The endpoint url. Let's open <a href="http://tinyurl.com/" target="_blank">TinyURL</a> and paste long version of endpoint url as below:
+![](https://github.com/c-534/templates/blob/master/_img/tinyurl_short.png).
 
-Then click "SHORTEN URL".You will receive shorter version of The endpoint url:
+Then click "Make TinyURL".You will receive shorter version of The endpoint url:
 ```
-https://goo.gl/SHORT_VERSION_OF_LINK
+http://tinyurl.com/short_alias
 ```
 Copy the entire link.
 <ol start=2>
