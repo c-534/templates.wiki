@@ -60,7 +60,7 @@ The endpoint you need to use should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
-Because of ServiceNow Express limitation of endpoint maximum size, you will need to create short version of The endpoint url. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste url as below:
+Because of ServiceNow Express limitation of endpoint maximum size, you will need to create short version of The endpoint url. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste long version of endpoint url as below:
 ![](https://github.com/c-534/templates/blob/master/_img/google_url_shortener.png).
 
 Then click "SHORTEN URL".You will receive shorter version of The endpoint url:
