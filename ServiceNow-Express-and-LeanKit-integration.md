@@ -85,7 +85,7 @@ Fill in the endpoint with c-534.io shorter link copied earlier in this tutorial.
 
 and fill inputs as below:
 
-![](https://github.com/c-534/templates/blob/master/_img/sn_post_edit.png).
+
 <ol start=5>
 <li>Now you can click "Update" to save newly created "REST message".</li>
 </ol>
