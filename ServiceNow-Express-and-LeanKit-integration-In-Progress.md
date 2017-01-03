@@ -74,7 +74,6 @@ Copy this link.
 ![](https://github.com/c-534/templates/blob/master/_img/snexpress_new_rest_message.png).
 
 Fill in the endpoint with c-534.io shorter urlsafe copied earlier in this tutorial.
-
 ![](https://github.com/c-534/templates/blob/master/_img/sn_new_rest_message.png).
 
 3. Now you can click "Submit" to save newly created REST message.
