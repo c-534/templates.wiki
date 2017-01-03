@@ -55,7 +55,7 @@ Now you are all set in c-534.io!
 In **ServiceNow Express** you will need to create one Business Rule and one "REST message" definition.
 Let's start from the creation "REST message".
 
-1. You will need endpoint url to create new "REST message":
+1. You will need endpoint url to create new "REST message".
 The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
