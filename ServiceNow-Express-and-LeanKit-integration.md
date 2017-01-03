@@ -56,14 +56,14 @@ In **ServiceNow Express** you will need to create one Business Rule and one "RES
 Let's start from the creation "REST message".
 
 1. You will need endpoint url to create new "REST message".
-The "Endpoint" you need to paste should be:
+The endpoint you need to use should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
-Because of ServiceNow Express limitation, you will need to create short version of The endpoint link. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste url as below:
+Because of ServiceNow Express limitation of endpoint maximum size, you will need to create short version of The endpoint url. Let's open <a href="https://goo.gl/" target="_blank">Google Url Shortener</a> and paste url as below:
 ![](https://github.com/c-534/templates/blob/master/_img/google_url_shortener.png).
 
-Then click "SHORTEN URL".You will receive shorter version of The endpoint link:
+Then click "SHORTEN URL".You will receive shorter version of The endpoint url:
 ```
 https://goo.gl/SHORT_VERSION_OF_LINK
 ```
