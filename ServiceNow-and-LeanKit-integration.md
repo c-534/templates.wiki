@@ -60,40 +60,39 @@ In **ServiceNow** you will need to create one Business Rule and one REST message
 ![](https://github.com/c-534/templates/blob/master/_img/servicenow_business_rule_new_edited.png)
 1. Setup "Advanced" properties of Business Rule by pasting this JavaScript code:
 ```javascript
-function onAfter(current, previous) {
-    try { 
-        var r = new sn_ws.RESTMessageV2('LeanKit', 'post');
-        var incident = {
-            "number": String(current.number),
-            "short_description": String(current.short_description)
-        };
-        var body = JSON.stringify(incident);
-        r.setRequestBody(body);
-        var response = r.execute();
-        var responseBody = response.getBody();
-        var httpStatus = response.getStatusCode();
-    }
-    catch(ex) {
+(function onAfter() {
+    try {
+        var r = new sn_ws.RESTMessageV2();
+        r.setHttpMethod('post');
+        r.setEndpoint('https://prod-k534-lit534.appspot.com/rest-json/URLSAFE_OF_YOUR_MICROSERVICE');
+        
+		var incident = {
+					"number": String(current.number),
+					"short_description": String(current.short_description)
+				};
+		var body = JSON.stringify(incident);
+		r.setRequestBody(body);
+		
+		var response = r.execute();
+		var responseStatus = response.getStatusCode();
+		var responseContentType = response.getHeader('Content-Type');
+		var rResponseBody = response.getBody();
+
+		}
+    catch (ex) {
         var message = ex.getMessage();
     }
-}
+})();
 ```
+and replacing "URLSAFE_OF_YOUR_MICROSERVICE" in this line:
+```javascript
+r.setEndpoint('https://prod-k534-lit534.appspot.com/rest-json/URLSAFE_OF_YOUR_MICROSERVICE');
+```
+with **Microservice** urlsafe you copied earlier in this tutorial.
+
 ![](https://github.com/c-534/templates/blob/master/_img/servicenow_business_rule_new_code_edited.png) 
 <ol start=4>
 <li>Click "Submit" to save newly created Business Rule.</li>
-<li>Now add a new "REST message" definition. It will be used by Business Rule.</li>
-</ol> 
-![](https://github.com/c-534/templates/blob/master/_img/servicenow_rest_message_edited.png)  
-<ol start=6>
-<li>Fill in the endpoint with <strong><a href="http://app.c-534.io" target="_blank">c-534.io</a></strong> along with <strong>Microservice</strong> urlsafe you copied earlier in this tutorial.</li>
-</ol> 
-![](https://github.com/c-534/templates/blob/master/_img/servicenow_rest_message_new_edited.png)
-The "Endpoint" you need to paste should be:
-```
-https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
-```
-<ol start=7>
-<li>Now you can click "Submit" to save newly created REST message.</li>
 </ol> 
 
 Now you have everything configured in **ServiceNow**!
