@@ -65,21 +65,17 @@ In **ServiceNow** you will need to create one Business Rule and one REST message
         var r = new sn_ws.RESTMessageV2();
         r.setHttpMethod('post');
         r.setEndpoint('https://prod-k534-lit534.appspot.com/rest-json/URLSAFE_OF_YOUR_MICROSERVICE');
-        
-		var incident = {
-					"number": String(current.number),
-					"short_description": String(current.short_description)
-				};
-		var body = JSON.stringify(incident);
-		r.setRequestBody(body);
-		
-		var response = r.execute();
-		var responseStatus = response.getStatusCode();
-		var responseContentType = response.getHeader('Content-Type');
-		var rResponseBody = response.getBody();
-
-		}
-    catch (ex) {
+        var incident = {
+            "number": String(current.number),
+            "short_description": String(current.short_description)
+        };
+        var body = JSON.stringify(incident);
+        r.setRequestBody(body);
+        var response = r.execute();
+        var responseStatus = response.getStatusCode();
+        var responseContentType = response.getHeader('Content-Type');
+        var rResponseBody = response.getBody();
+    } catch (ex) {
         var message = ex.getMessage();
     }
 })();
@@ -90,7 +86,7 @@ r.setEndpoint('https://prod-k534-lit534.appspot.com/rest-json/URLSAFE_OF_YOUR_MI
 ```
 with **Microservice** urlsafe you copied earlier in this tutorial.
 
-![](https://github.com/c-534/templates/blob/master/_img/servicenow_business_rule_new_code_edited.png) 
+![](https://github.com/c-534/templates/blob/master/_img/servicenow_business_rule_new_code_edited2.png) 
 <ol start=4>
 <li>Click "Submit" to save newly created Business Rule.</li>
 </ol> 
